@@ -533,7 +533,7 @@ function tab(d){$('#viewC').hidden=d;$('#viewD').hidden=!d;$('#tabC').setAttribu
 $('#tabC').onclick=()=>tab(false);$('#tabD').onclick=()=>tab(true);
 window.addEventListener('storage',e=>{if(e.key===KEY){const s=load();if(s){db=s;renderDash();checkUpdates()}}});
 $('#compose').onsubmit=e=>{e.preventDefault();const v=$('#txt').value.trim();if(!v)return;$('#txt').value='';onText(v)};
-function greet(){bot("<p>Marhaba! I'm Noor from Sparkle Home. I can book a clean in a couple of minutes, show you exactly what's included, and let you choose your cleaner. You only pay after you approve the clean.</p><p>What do you need?</p>");greetChips()}
+function greet(){bot("<p>Marhaba! I'm Noor from Sparkle Home. I can book a cleaning service in a couple of minutes, show you exactly what's included, and let you choose your cleaner. You only pay after you approve the clean.</p><p>What do you need?</p>");greetChips()}
 db=load();if(!db){db=seed();save()}
 renderBox();greet();
 }
